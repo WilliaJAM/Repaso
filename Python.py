@@ -4,6 +4,6 @@ print('XD')
 print('Hola mundo')
 #Hola mundo
 
-
-def xd():
-    pass
+#Función  que suma dos numeros enteros
+def sum_a_number(n_1:int, n_2:int)->int:
+    return n_1 + n_2
