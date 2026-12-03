@@ -7,3 +7,9 @@ print('Hola mundo')
 
 def xd():
     pass
+
+#XDXDXDXDXDXDXD
+#Hola mundo
+
+if True:
+    pass
