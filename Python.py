@@ -11,8 +11,5 @@ def sum_a_number(n_1:int, n_2:int)->int:
 def xd():
     pass
 
-#XDXDXDXDXDXDXD
-#Hola mundo
-
 if True:
     pass
